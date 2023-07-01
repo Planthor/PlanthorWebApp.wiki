@@ -21,8 +21,8 @@ editor config:
 *  indent 2
 *  has space inside empty tag (ex: <Header/> => should <Header />)
    <ul>
-     <li>Fantastic
-     <li>Great
+     <li>Fantastic</li>
+     <li>Great</li>
    </ul>
     
 
