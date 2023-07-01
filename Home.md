@@ -14,6 +14,7 @@ editor config:
 * indent_size: 2
 * max_line_length=80
 * end_of_line: lf
+* html_space_inside_emty_tag
 
 
 
