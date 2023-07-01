@@ -17,7 +17,7 @@ editor config:
 * html_space_inside_emty_tag
 
 
-**Html format: **
+**Html format:**
 *  indent 2
 *  has space inside empty tag (ex: <Header/> => should <Header />)
 
