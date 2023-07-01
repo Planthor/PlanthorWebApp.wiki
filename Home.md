@@ -20,9 +20,11 @@ editor config:
 **Html format: **
 *  indent 2
 *  has space inside empty tag (ex: <Header/> => should <Header />)
+
 **Css format:**
 *  indent 2
 *  .class-name{}
+
 **Type script:**
 *  indent 2
 *  using camelCase to name function:
