@@ -36,7 +36,7 @@ editor config:
  }
 ```
 
-**Type script:**
+**TypeScript:**
 *  indent 2
 *  using camelCase to name function:
 *  function should using ES6 syntax (ex: const functionName = (params:type)=>{})
