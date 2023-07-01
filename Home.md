@@ -20,7 +20,7 @@ editor config:
 **Html format:**
 *  indent 2
 *  has space inside empty tag (ex: <Header/> => should <Header />)
-```
+```html
    <ul>
      <li>Fantastic</li>
      <li>Great</li>
@@ -30,9 +30,11 @@ editor config:
 
 **Css format:**
 *  indent 2
-*  .example {
-    color: blue;
-   }
+```css
+.example {
+   color: blue;
+ }
+```
 
 **Type script:**
 *  indent 2
