@@ -36,6 +36,13 @@ editor config:
 *  indent 2
 *  using camelCase to name function:
 *  function should using ES6 syntax (ex: const functionName = (params:type)=>{})
+*  use undefined instead null
+
+**Comments:**
+* Use JSDoc style comments for functions, interfaces, enums, and classes.
+
+**String:**
+* using double quotes
 
 
 
