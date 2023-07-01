@@ -20,10 +20,17 @@ editor config:
 **Html format:**
 *  indent 2
 *  has space inside empty tag (ex: <Header/> => should <Header />)
+   <ul>
+     <li>Fantastic
+     <li>Great
+   </ul>
+    
 
 **Css format:**
 *  indent 2
-*  .class-name{}
+*  .example {
+    color: blue;
+   }
 
 **Type script:**
 *  indent 2
